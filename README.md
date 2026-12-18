@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi all, I'm KaiCole58804
 
-<!--
-**KaiCole58804/KaiCole58804** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend engineer · Always shipping something
 
-Here are some ideas to get you started:
+I'm a frontend engineer. Open source believer. Writing from Bangkok.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## When I'm not coding
+
+- Loves CTFs and camping
+- Weekends are for side projects and long walks
+
+## Currently
+
+- 🔨 Building a parser for an obscure format
+- 📚 Learning Bash and Rust
+- 🧪 Exploring web performance
+
+## Spoken languages
+
+- Native Korean, fluent Arabic
+
+## On my radar
+
+- CLI design
+- side projects
+- automation
+
+## About me
+
+- 🌱 Learning Mandarin and French
+- 📍 Based in Bangkok
+- 🔭 Currently building a local-first app
+
+_Happy coding!_
